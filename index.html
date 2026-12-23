@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Technology Portfolio | Learn. Build. Explore.</title>
+  <meta name="description" content="Academic Web Technology portfolio featuring four core modules: HTML &amp; CSS, JavaScript, Node.js, and React.js.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ==================== MINIMAL NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Web Technology Portfolio Home">
+        <span class="brand-mark">WT</span>
+        <span>Web Technology Portfolio</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="html-css.html">HTML &amp; CSS</a></li>
+          <li><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li><a class="nav-link" href="nodejs.html">Node.js</a></li>
+          <li><a class="nav-link" href="react.html">React.js</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-centered">
+          <span class="eyebrow">Academic Web Technology Showcase · 2026</span>
+          <h1 class="hero-title">Web Technology <span class="mint">Portfolio</span></h1>
+          <p class="hero-tagline">Learn. Build. Explore.</p>
+          <p class="hero-lead">
+            A focused Computer Science Engineering academic portfolio documenting structured concepts, practical programs, interactive demonstrations, and source code across four foundational web development modules.
+          </p>
+          <div class="btn-group hero-actions">
+            <a href="#modules" class="btn btn-primary">
+              Explore Modules
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOUR CORE MODULES ==================== -->
+    <section class="section section-light" id="modules">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Core Coursework</span>
+          <h2>Four Web Technology Modules</h2>
+          <p>
+            Select a module below to review theory notes, complete source code, step-by-step explanations, practical outputs, and interactive examples.
+          </p>
+        </div>
+
+        <div class="grid-2" style="gap:1.75rem;">
+          <!-- 1. HTML & CSS -->
+          <article class="module-card">
+            <div class="module-card-top">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <span class="module-index">MODULE 01</span>
+            </div>
+            <h3>HTML &amp; CSS</h3>
+            <p>
+              Semantic page structure, elements, lists, tables, forms, CSS selectors, box model, Flexbox layouts, typography, and responsive web design fundamentals.
+            </p>
+            <div class="module-card-meta">
+              <span class="tag">15 Concepts</span>
+              <span class="tag">3 Practicals</span>
+              <span class="tag">Responsive Layout</span>
+            </div>
+            <a href="html-css.html" class="btn btn-dark">
+              <span>Explore Module</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <!-- 2. JavaScript -->
+          <article class="module-card">
+            <div class="module-card-top">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <span class="module-index">MODULE 02</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>
+              Client-side programming logic including variables, control flow, functions, arrays, objects, DOM manipulation, events, form validation, and live demos.
+            </p>
+            <div class="module-card-meta">
+              <span class="tag">12 Concepts</span>
+              <span class="tag">4 Live Demos</span>
+              <span class="tag">DOM &amp; Events</span>
+            </div>
+            <a href="javascript.html" class="btn btn-dark">
+              <span>Explore Module</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <!-- 3. Node.js -->
+          <article class="module-card">
+            <div class="module-card-top">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <span class="module-index">MODULE 03</span>
+            </div>
+            <h3>Node.js</h3>
+            <p>
+              Server-side JavaScript runtime, npm packages, modules, file system operations, HTTP servers, Express.js routing, middleware, and REST API concepts.
+            </p>
+            <div class="module-card-meta">
+              <span class="tag">11 Concepts</span>
+              <span class="tag">Lab Templates</span>
+              <span class="tag">Backend Basics</span>
+            </div>
+            <a href="nodejs.html" class="btn btn-dark">
+              <span>Explore Module</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <!-- 4. React.js -->
+          <article class="module-card">
+            <div class="module-card-top">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg>
+              </div>
+              <span class="module-index">MODULE 04</span>
+            </div>
+            <h3>React.js</h3>
+            <p>
+              Component-based UI engineering covering JSX, props, state, event handling, conditional rendering, lists with keys, hooks, and multi-file code examples.
+            </p>
+            <div class="module-card-meta">
+              <span class="tag">12 Concepts</span>
+              <span class="tag">Multi-File Code</span>
+              <span class="tag">UI Components</span>
+            </div>
+            <a href="react.html" class="btn btn-dark">
+              <span>Explore Module</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MINIMAL FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-minimal">
+      <div class="footer-brand">
+        <span class="brand-mark">WT</span>
+        <span>Web Technology Portfolio · <span data-current-year>2026</span></span>
+      </div>
+      <span class="footer-meta">Learn. Build. Explore.</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
